@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="remove.html" id="anchor">click</a>
+
+    <script>
+        let anchor = document.getElementById("anchor");
+        anchor.addEventListener('click',function(event){
+            event.preventDefault();
+            anchor.textContent = "Hello Java"
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+body{
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+}
+
+.a2{
+    width: 100vw;
+    display: flex;
+    /* justify-content: space-between; */
+    background-color: aqua;
+    position: relative;
+    gap: 80px;
+}
+
+.nav{
+    width: 50%;
+    position: relative;
+    left: 20px;
+}
+
+.a3{
+    display: flex;
+    gap: 5px;
+}
+
+.img{
+    width: 50%;
+    height: 100vh;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.form{
+    width: 50%;
+    height: 100vh;
+    font-size: 25px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    padding-left: 5px;
+}
+
+button{
+    cursor: pointer;
+}
+
+form{
+    width: 30%;
+    object-fit: cover;
+    /* display: flex;
+    flex-direction: column; */
+    gap: 20px;
+}
